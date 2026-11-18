@@ -28,6 +28,14 @@
 
 ## 下载与使用
 
+### 更多平台（预览版）
+
+- [DeepSeek Harness 素材包](./platforms/naiwa-dsh-asset-pack.zip)：含 v2 图集和导入说明，尚未在 Harness 实机验证。
+- [Agent Pets 素材包](./platforms/naiwa-agent-pets-pack.zip)：通过 1.0.4 素材校验；悬停大笑与 AI 联动尚未完成实机验证。
+- [Windows 独立桌宠](./platforms/naiwa-windows-preview.zip)：预览版，提供待机、悬停大笑和拖动；透明窗口及鼠标交互尚待实机验收。
+
+以下步骤用于 ChatGPT 宠物：
+
 1. 下载上方 ZIP 并解压，或单独下载 `naiwa-pet-spritesheet-v2.png`。
 2. 在 ChatGPT 桌面应用打开 **Settings → Pets → Create pet**。应用会打开创建宠物的新对话。
 3. 在新对话中附上 PNG，并说明：**“请将这张 v2 精灵图作为奶蛙宠物使用，保留图集像素，不要重新绘制角色。”**

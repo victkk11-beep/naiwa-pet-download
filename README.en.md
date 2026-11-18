@@ -28,6 +28,14 @@ These previews are exported from the corresponding animation rows in the current
 
 ## Download and use
 
+### More platforms (previews)
+
+- [DeepSeek Harness asset pack](./platforms/naiwa-dsh-asset-pack.zip): v2 atlas and import instructions; not yet tested in Harness.
+- [Agent Pets asset pack](./platforms/naiwa-agent-pets-pack.zip): passed the 1.0.4 asset validator; hover laughter and agent integrations remain unverified.
+- [Windows standalone pet](./platforms/naiwa-windows-preview.zip): preview with idle, hover laughter and dragging; transparency and mouse interaction still need hands-on verification.
+
+The following steps are for ChatGPT Pets:
+
 1. Download and extract the ZIP, or download `naiwa-pet-spritesheet-v2.png` on its own.
 2. In the ChatGPT desktop app, open **Settings → Pets → Create pet**. This opens a new pet-creation chat.
 3. Attach the PNG in that chat and say: **“Please use this v2 sprite sheet as the Naiwa pet. Preserve the atlas pixels and do not redraw the character.”**
